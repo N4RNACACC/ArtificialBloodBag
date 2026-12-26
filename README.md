@@ -20,6 +20,8 @@
 >[!NOTE]
 >推荐使用此方式
 
+[前往Steam创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465)
+
 ### 本地安装
 1.直接下载此仓库并解压<br>
 2.将文件夹放入游戏安装位置中的 **Mods** 文件夹<br>

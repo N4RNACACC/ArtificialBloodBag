@@ -22,6 +22,8 @@ Recipe<br>
 >[!NOTE]
 >Recommand install the mod in this way
 
+[Subscribe at Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465)
+
 ### Native Install
 1.Download this repository and extract<br>
 2.Copy or move the folder to your Mods folder of game<br>
