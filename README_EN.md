@@ -1,0 +1,35 @@
+# Artificial Blood Bag
+(My English is not good, welcome to commit fix through Pull Requests :) )
+
+[简体中文](README.md) | **English**<br>
+
+SupportedVersions: 1.7
+
+Adds an Artificial Blood Bag to RimWorld that inherits the blood transfusion functionality of the hemogen pack from the Biotech DLC, implemented in XML.
+
+>[!IMPORTANT]
+>Requires the **Biotech DLC**.
+
+Artificial Blood Bag are crafted at the **Drug Lab** after researching **Medicine Production**.<br>
+Need to be stored in a cold storage facility(spoils in 2.2 days in open enviroment ).<br>
+
+Recipe<br>
+2× Neutroamine → 1× Artificial Blood Bag
+
+
+## How to Use
+### Steam Workshop
+>[!NOTE]
+>Recommand install the mod in this way
+
+### Native Install
+1.Download this repository and extract<br>
+2.Copy or move the folder to your Mods folder of game<br>
+3.Startup game and active the mod in Mods<br>
+4.Click "Save and apply changes" and waiting for game reboot<br>
+5.Enjoy<br>
+
+## LICENSE
+
+This mod is open-sourced under the MIT License.<br>
+See [LICENSE.md](LICENSE.md) for details.

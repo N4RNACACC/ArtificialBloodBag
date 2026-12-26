@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>MakeArtificialBloodBag</defName>
+    <label>制作人工血袋</label>
+    <description>使用中性胺制作人工血袋</description>
+    <jobString>正在制作人工血袋</jobString>
+    <workAmount>600</workAmount>
+    <researchPrerequisite>MedicineProduction</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <products>
+      <ArtificialBloodBag>1</ArtificialBloodBag>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef[defName="BloodTransfusion"]/ingredients/li/filter/thingDefs</xpath>
+    <value>
+      <li>ArtificialBloodBag</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RecipeDef[defName="BloodTransfusion"]/fixedIngredientFilter/thingDefs</xpath>
+    <value>
+      <li>ArtificialBloodBag</li>
+    </value>
+  </Operation>
+</Patch>

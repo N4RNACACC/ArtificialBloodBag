@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>N4RNAC.ArtificialBloodBag</packageId>
+  <name>Artificial Blood Bag</name>
+  <author>N4RNAC</author>
+  <description>
+    !!! 需要生物技术DLC !!!
+    允许在药物实验台使用中性胺制造人工血袋，继承生物技术DLC血原包的输血功能。
+    完成研究 医药生产 后可在 药物实验台 制造人工血袋。
+    人工血袋需要在低温下储存。
+    ————————————————————————————
+    !!! Requires the Biotech DLC !!!
+    Allows making artificial blood bags from neutroamine at the drug lab, inheriting the blood transfusion functionality of the hemogen pack.
+    Artificial blood bags are crafted at the Drug Lab after researching Medicine Production.
+    Artificial blood bags need to be stored in a cold storage facility.
+  </description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>ludeon.rimworld.biotech</packageId>
+      <displayName>Biotech</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>ludeon.rimworld.biotech</li>
+  </loadAfter>
+</ModMetaData>
