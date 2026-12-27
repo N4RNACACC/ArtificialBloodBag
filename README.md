@@ -36,4 +36,4 @@
 详见[LICENSE.md](LICENSE.md)
 
 [SteamWorkshop]: https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465
-[ArtistPersonalURL]: https://steamcommunity.com/profiles/76561199225020294/
+[ArtistPersonalURL]: https://space.bilibili.com/1849373556
