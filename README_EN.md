@@ -14,7 +14,7 @@ Artificial Blood Bag are crafted at the **Drug Lab** after researching **Medicin
 Need to be stored in a cold storage facility(spoils in 2.2 days in open enviroment ).<br>
 
 Recipe<br>
-2× Neutroamine → 1× Artificial Blood Bag
+2× Neutroamine -> 1× Artificial Blood Bag
 
 
 ## How to Use
@@ -22,7 +22,7 @@ Recipe<br>
 >[!NOTE]
 >Recommand install the mod in this way
 
-[Subscribe at Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465)
+[Subscribe at Steam Workshop][SteamWorkshop]
 
 ### Native Install
 1.Download this repository and extract<br>
@@ -31,7 +31,13 @@ Recipe<br>
 4.Click "Save and apply changes" and waiting for game reboot<br>
 5.Enjoy<br>
 
+## Thanks
+Thanks to [@路人][ArtistPersonalURL] for making the texture of Artificial Blood Bag
+
 ## LICENSE
 
 This mod is open-sourced under the MIT License.<br>
 See [LICENSE.md](LICENSE.md) for details.
+
+[SteamWorkshop]: https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465
+[ArtistPersonalURL]: https://steamcommunity.com/profiles/76561199225020294/

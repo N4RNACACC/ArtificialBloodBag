@@ -20,7 +20,7 @@
 >[!NOTE]
 >推荐使用此方式
 
-[前往Steam创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465)
+[前往Steam创意工坊订阅][SteamWorkshop]
 
 ### 本地安装
 1.直接下载此仓库并解压<br>
@@ -28,6 +28,12 @@
 3.启动游戏并在 **Mods配置** 中启用该MOD<br>
 4.保存配置并等待游戏重启<br>
 
+## 谢鸣
+感谢 [@路人][ArtistPersonalURL] 绘制的人工血袋贴图
+
 ## LICENSE
 此Mod基于 MIT License 开源<br>
 详见[LICENSE.md](LICENSE.md)
+
+[SteamWorkshop]: https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465
+[ArtistPersonalURL]: https://steamcommunity.com/profiles/76561199225020294/
