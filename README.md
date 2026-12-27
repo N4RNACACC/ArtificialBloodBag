@@ -29,7 +29,7 @@
 4.保存配置并等待游戏重启<br>
 
 ## 谢鸣
-感谢 [@路人][ArtistPersonalURL] 绘制的人工血袋贴图
+感谢 [@Passer_by_CaT][ArtistPersonalURL] 绘制的人工血袋贴图
 
 ## LICENSE
 此Mod基于 MIT License 开源<br>

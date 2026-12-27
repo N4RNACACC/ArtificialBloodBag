@@ -32,7 +32,7 @@ Recipe<br>
 5.Enjoy<br>
 
 ## Thanks
-Thanks to [@路人][ArtistPersonalURL] for making the texture of Artificial Blood Bag
+Thanks to [@Passer_by_CaT][ArtistPersonalURL] for making the texture of Artificial Blood Bag
 
 ## LICENSE
 
