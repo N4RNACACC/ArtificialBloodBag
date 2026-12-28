@@ -23,7 +23,7 @@
 [前往Steam创意工坊订阅][SteamWorkshop]
 
 ### 本地安装
-1.直接下载此仓库并解压<br>
+1.从 [Release][LatestRelease] 中下载Mod的zip包并解压<br>
 2.将文件夹放入游戏安装位置中的 **Mods** 文件夹<br>
 3.启动游戏并在 **Mods配置** 中启用该MOD<br>
 4.保存配置并等待游戏重启<br>
@@ -35,5 +35,6 @@
 此Mod基于 MIT License 开源<br>
 详见[LICENSE.md](LICENSE.md)
 
+[LatestRelease]: https://github.com/N4RNACACC/ArtificialBloodBag/releases/latest
 [SteamWorkshop]: https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465
 [ArtistPersonalURL]: https://space.bilibili.com/1849373556

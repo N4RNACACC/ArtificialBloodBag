@@ -25,7 +25,7 @@ Recipe<br>
 [Subscribe at Steam Workshop][SteamWorkshop]
 
 ### Native Install
-1.Download this repository and extract<br>
+1.Download the mod from [Release][LatestRelease] and extract it<br>
 2.Copy or move the folder to your Mods folder of game<br>
 3.Startup game and active the mod in Mods<br>
 4.Click "Save and apply changes" and waiting for game reboot<br>
@@ -39,5 +39,6 @@ Thanks to [@Passer_by_CaT][ArtistPersonalURL] for making the texture of Artifici
 This mod is open-sourced under the MIT License.<br>
 See [LICENSE.md](LICENSE.md) for details.
 
+[LatestRelease]: https://github.com/N4RNACACC/ArtificialBloodBag/releases/latest
 [SteamWorkshop]: https://steamcommunity.com/sharedfiles/filedetails/?id=3863765465
 [ArtistPersonalURL]: https://space.bilibili.com/1849373556
