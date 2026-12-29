@@ -1,5 +1,6 @@
 # Ignore Assets
 .idea/*
+1.7/Assemblies/*
 Assets.zip
 Assets.zip.fingerprint
 Assets.zip.roles
