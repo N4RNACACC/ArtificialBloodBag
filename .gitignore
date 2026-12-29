@@ -1,5 +1,8 @@
 # Ignore Assets
+.idea/*
 Assets.zip
 Assets.zip.fingerprint
 Assets.zip.roles
 Assets.zip.stamps
+Source/ArtificialBloodBag/obj/*
+Source/ArtificialBloodBag/bin/*
