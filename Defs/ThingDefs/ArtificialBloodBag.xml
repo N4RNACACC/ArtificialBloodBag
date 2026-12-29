@@ -38,16 +38,10 @@
     </thingCategories>
     <ingestible>
       <foodType>Fluid</foodType>
-      <preferability>DesperateOnly</preferability>
+      <preferability>NeverForNutrition</preferability>
       <canAutoSelectAsFoodForCaravan>false</canAutoSelectAsFoodForCaravan>
       <nonDrugIngestibleWithoutFoodNeed>true</nonDrugIngestibleWithoutFoodNeed>
-      <specialThoughtDirect>IngestedHemogenPack</specialThoughtDirect>
       <ingestSound>HemogenPack_Consume</ingestSound>
-      <outcomeDoers>
-        <li Class="IngestionOutcomeDoer_OffsetHemogen">
-          <offset>0.2</offset>
-        </li>
-      </outcomeDoers>
     </ingestible>
     <comps>
       <li Class="CompProperties_Forbiddable"/>
